@@ -2,7 +2,7 @@
 
 
 ### О нас
-*  тут ссылка на страницу о нас
+*  [О нас](https://github.com/AttractorSchool/ESDP-AP-7-team-1/wiki/%D0%9E-%D0%BD%D0%B0%D1%81)
 
 ### Библиотека
 * [Django](https://github.com/AttractorSchool/ESDP-AP-7-team-1/wiki/Django-framework)
